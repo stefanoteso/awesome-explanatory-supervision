@@ -408,6 +408,10 @@ Approaches that regularize the model's explanations in an unsupervised manner, o
 
 ### [Applications](#applications)
 
+- **Causal Explanation-Guided Learning for Organ Allocation**
+  Alessandro Marchese, Jeroen Berrevoets, Sam Verboven; NeurIPS 2025 [paper](https://proceedings.neurips.cc/paper_files/paper/2025/hash/fde7a53da2d95f459331e308e684c9a9-Abstract-Conference.html)
+  `Notes: learns from routinely recorded refusal explanations as direction-only counterfactual supervision for organ offer acceptance.`
+
 - **Improving a neural network model by explanation-guided training for glioma classification based on MRI data**
   Frantisek Sefcik, Wanda Benesova; arXiv 2021 [paper](https://arxiv.org/pdf/2107.02008)
   `Notes: based on layer-wise relevance propagation.`
